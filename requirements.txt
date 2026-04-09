@@ -1,0 +1,5 @@
+# Uygulama ikonlarını dinamik oluşturmak için gereklidir (İsteğe bağlı)
+Pillow>=9.0.0
+
+# NOT: tkinter, sqlite3, hashlib, locale, datetime gibi modüller Python standart kütüphanesindedir.
+# Ek bir kurulum gerektirmez. Python 3.8+ önerilir.
